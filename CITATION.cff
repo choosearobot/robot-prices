@@ -7,7 +7,7 @@ authors:
   - family-names: "de la Fouchardière"
     given-names: "Antoine"
     affiliation: "ChooseARobot (Bogno Capital)"
-    # orcid: "https://orcid.org/0000-0000-0000-0000"   <- remplacer par l'ORCID, puis retirer le dièse
+    orcid: "https://orcid.org/0009-0006-3024-522X"
 version: "2026-12-21"
 date-released: "2026-12-21"
 license: CC-BY-4.0
