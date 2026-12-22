@@ -1,0 +1,143 @@
+{
+  "version_schema": "2.0.0",
+  "cle_primaire": "id",
+  "csv": {
+    "encodage": "UTF-8",
+    "bom": false,
+    "separateur": ";",
+    "fin_de_ligne": "LF",
+    "valeur_absente": "NULL"
+  },
+  "json": {
+    "table": "lignes",
+    "valeur_absente": null
+  },
+  "metadonnees_json": {
+    "titre": "Titre bibliographique du relevé.",
+    "version_schema": "Version du format décrite dans ce dictionnaire.",
+    "version": "Identifiant de l’édition au format AAAA-MM, avec un éventuel suffixe de correction .rNN.",
+    "date": "Date d’arrêté du lot au format AAAA-MM-JJ.",
+    "publiee": "Date de publication au format AAAA-MM-JJ. La valeur null indique une date inconnue en préparation.",
+    "doi": "DOI Zenodo de l’édition. La valeur null indique un DOI encore inconnu en préparation.",
+    "licence": "Adresse du texte de licence de la compilation.",
+    "nombre": "Nombre d’observations distinctes exportées.",
+    "couverture": "Tableau des deux bornes inclusives des dates des observations exportées, de la plus ancienne à la plus récente.",
+    "lignes": "Tableau des observations décrit par les colonnes ci-dessous."
+  },
+  "colonnes": [
+    {
+      "nom": "id",
+      "type": "string",
+      "nullable": false,
+      "definition": "Identifiant stable de l’observation dans le registre. Il permet de désigner une ligne dans une citation."
+    },
+    {
+      "nom": "modele",
+      "type": "string",
+      "nullable": false,
+      "definition": "Identifiant du modèle dans le registre."
+    },
+    {
+      "nom": "categorie",
+      "type": "string",
+      "nullable": false,
+      "definition": "Famille du modèle dans le registre."
+    },
+    {
+      "nom": "version",
+      "type": "string",
+      "nullable": true,
+      "definition": "Version commerciale du robot explicitement associée au prix dans l’observation."
+    },
+    {
+      "nom": "vendeur",
+      "type": "string",
+      "nullable": false,
+      "definition": "Nom du vendeur ou du loueur qui a présenté l’offre."
+    },
+    {
+      "nom": "pays_code",
+      "type": "string",
+      "nullable": true,
+      "definition": "Code à deux lettres minuscules du pays d’établissement du vendeur. La zone de livraison relève des conditions de l’offre."
+    },
+    {
+      "nom": "prix",
+      "type": "number",
+      "nullable": false,
+      "definition": "Montant affiché dans la devise d’origine ou borne basse lorsque prix_max est renseigné."
+    },
+    {
+      "nom": "prix_max",
+      "type": "number",
+      "nullable": true,
+      "definition": "Borne haute de la fourchette sourcée, dans la même devise et sur la même base que prix."
+    },
+    {
+      "nom": "devise",
+      "type": "string",
+      "nullable": false,
+      "definition": "Code de la devise d’origine. Les montants gardent leur devise de relevé."
+    },
+    {
+      "nom": "taxe",
+      "type": "string",
+      "nullable": true,
+      "definition": "Base fiscale indiquée à la source. HT signifie hors taxes et TTC toutes taxes comprises."
+    },
+    {
+      "nom": "unite",
+      "type": "string",
+      "nullable": false,
+      "definition": "Unité du tarif. Elle désigne un achat ou la période de location indiquée dans le registre."
+    },
+    {
+      "nom": "engagement_mois",
+      "type": "integer",
+      "nullable": true,
+      "definition": "Nombre entier positif de mois exigés pour le tarif mensuel. Une valeur absente ne signifie pas que le tarif est sans engagement."
+    },
+    {
+      "nom": "perimetre",
+      "type": "object",
+      "nullable": true,
+      "definition": "Objet JSON, également encodé en JSON dans la cellule CSV. La liste inclus donne les éléments compris et exclus ceux facturés en plus ou exclus. Un élément non cité reste indéterminé. Une valeur absente indique un périmètre non établi."
+    },
+    {
+      "nom": "type_prix",
+      "type": "string",
+      "nullable": false,
+      "definition": "Nature du prix dans le registre. Les valeurs sont catalogue, revendeur et location."
+    },
+    {
+      "nom": "nature_source",
+      "type": "string",
+      "nullable": false,
+      "definition": "La valeur page_vendeur désigne une offre présentée directement par le vendeur ou le fabricant."
+    },
+    {
+      "nom": "statut",
+      "type": "string",
+      "nullable": false,
+      "definition": "La valeur recoupe indique que le montant a été confirmé directement dans le registre."
+    },
+    {
+      "nom": "date",
+      "type": "date",
+      "nullable": false,
+      "definition": "Date pertinente du prix dans le registre, au format AAAA-MM-JJ. Le registre retient la date du relevé ou celle de sa relecture directe."
+    },
+    {
+      "nom": "url_source",
+      "type": "string",
+      "nullable": false,
+      "definition": "Adresse HTTPS de l’offre source associée à l’observation."
+    },
+    {
+      "nom": "incluse",
+      "type": "boolean",
+      "nullable": false,
+      "definition": "La ligne a été retenue pour le lot. Cette valeur est true en JSON et oui en CSV."
+    }
+  ]
+}

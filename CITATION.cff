@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below. When you reuse a single price, also give its id, its observed_on date and its source_url."
+type: dataset
+title: "Robot prices: record of observed offers (ChooseARobot)"
+abstract: "Dated, sourced prices of professional robots (humanoids, quadrupeds, service robots, cleaning robots, cobots) observed at named sellers and rental companies, several sellers per model, with a verification status, a reading date and the original currency, tax basis and unit for every price."
+authors:
+  - family-names: "de la Fouchardière"
+    given-names: "Antoine"
+    affiliation: "ChooseARobot (Bogno Capital)"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   <- remplacer par l'ORCID, puis retirer le dièse
+version: "2026-12-21"
+date-released: "2026-12-21"
+license: CC-BY-4.0
+url: "https://choosearobot.com/en-gb/prices"
+repository: "https://github.com/choosearobot/robot-prices"
+doi: "10.5281/zenodo.25334710"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25334710"
+    description: "Concept DOI: all editions"
+  - type: doi
+    value: "10.5281/zenodo.25334711"
+    description: "Edition 2026-12 (150 confirmed offers, frozen on 13 December 2026)"
+  - type: url
+    value: "https://choosearobot.com/fr-fr/prix"
+    description: "Register page, French"
+keywords:
+  - robot prices
+  - professional robots
+  - humanoid robots
+  - quadruped robots
+  - cleaning robots
+  - service robots
+  - cobots
+  - robot rental
+  - open data

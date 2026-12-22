@@ -1,0 +1,345 @@
+{
+ "nom": "Dictionnaire des colonnes du relevé des offres observées",
+ "name": "Column dictionary of the record of observed offers",
+ "version_schema": "1.0.0",
+ "valeur_absente": {
+  "csv": "non établi",
+  "json": null
+ },
+ "note_fr": "Les valeurs restent en français dans les deux exports ; seuls les en-têtes changent. Une colonne à valeurs fermées liste ses valeurs admises.",
+ "note_en": "Values stay in French in both exports; only the headers differ. A closed-value column lists its allowed values.",
+ "colonnes": [
+  {
+   "fr": "id",
+   "en": "id",
+   "definition_fr": "Identifiant stable de la ligne de prix",
+   "definition_en": "Stable identifier of the price line",
+   "valeurs": null
+  },
+  {
+   "fr": "modele",
+   "en": "model",
+   "definition_fr": "Nom du modèle",
+   "definition_en": "Model name",
+   "valeurs": null
+  },
+  {
+   "fr": "version",
+   "en": "variant",
+   "definition_fr": "Version nommée par la page ; vide si la page n'en nomme aucune",
+   "definition_en": "Variant named by the page; empty when the page names none",
+   "valeurs": null
+  },
+  {
+   "fr": "fabricant",
+   "en": "manufacturer",
+   "definition_fr": "Fabricant",
+   "definition_en": "Manufacturer",
+   "valeurs": null
+  },
+  {
+   "fr": "categorie",
+   "en": "category",
+   "definition_fr": "Famille de robot",
+   "definition_en": "Robot family",
+   "valeurs": null
+  },
+  {
+   "fr": "vendeur",
+   "en": "seller",
+   "definition_fr": "Vendeur ou loueur nommé par la source",
+   "definition_en": "Seller or rental company named by the source",
+   "valeurs": null
+  },
+  {
+   "fr": "pays_vendeur",
+   "en": "seller_country",
+   "definition_fr": "Pays d'établissement du vendeur, s'il est lu",
+   "definition_en": "Country where the seller is established, when read",
+   "valeurs": null
+  },
+  {
+   "fr": "prix",
+   "en": "price",
+   "definition_fr": "Montant lu, ou borne basse quand prix_max est rempli",
+   "definition_en": "Amount read, or lower bound when price_max is filled",
+   "valeurs": null
+  },
+  {
+   "fr": "prix_max",
+   "en": "price_max",
+   "definition_fr": "Borne haute d'une fourchette",
+   "definition_en": "Upper bound of a range",
+   "valeurs": null
+  },
+  {
+   "fr": "devise",
+   "en": "currency",
+   "definition_fr": "Devise de la page, jamais convertie",
+   "definition_en": "Currency of the page, never converted",
+   "valeurs": [
+    "EUR",
+    "USD",
+    "GBP",
+    "CNY",
+    "CHF",
+    "AED"
+   ]
+  },
+  {
+   "fr": "taxe",
+   "en": "tax_basis",
+   "definition_fr": "HT (hors taxes) ou TTC (toutes taxes comprises), si la page le dit",
+   "definition_en": "HT (excluding tax) or TTC (including tax), when the page says so",
+   "valeurs": [
+    "HT",
+    "TTC"
+   ]
+  },
+  {
+   "fr": "type_prix",
+   "en": "price_type",
+   "definition_fr": "Nature du prix : prix du catalogue du fabricant, prix d'un revendeur, estimation, location",
+   "definition_en": "Kind of price: manufacturer's list price, reseller's price, estimate, rental",
+   "valeurs": [
+    "catalogue",
+    "revendeur",
+    "estimation",
+    "location"
+   ]
+  },
+  {
+   "fr": "unite",
+   "en": "unit",
+   "definition_fr": "Unité du prix : achat, par jour, par semaine, par mois",
+   "definition_en": "Unit of the price: purchase, per day, per week, per month",
+   "valeurs": [
+    "achat",
+    "par heure",
+    "par demi-journée",
+    "par jour",
+    "par semaine",
+    "par mois"
+   ]
+  },
+  {
+   "fr": "date_releve",
+   "en": "observed_on",
+   "definition_fr": "Date de la première lecture",
+   "definition_en": "Date of the first reading",
+   "valeurs": null
+  },
+  {
+   "fr": "date_publication_source",
+   "en": "source_published_on",
+   "definition_fr": "Date de publication de la source, si elle est lue",
+   "definition_en": "Publication date of the source, when read",
+   "valeurs": null
+  },
+  {
+   "fr": "source",
+   "en": "source_name",
+   "definition_fr": "Nom de la source",
+   "definition_en": "Name of the source",
+   "valeurs": null
+  },
+  {
+   "fr": "url_source",
+   "en": "source_url",
+   "definition_fr": "Adresse de la page lue",
+   "definition_en": "Address of the page read",
+   "valeurs": null
+  },
+  {
+   "fr": "disponibilite",
+   "en": "availability",
+   "definition_fr": "Disponibilité affichée par la page",
+   "definition_en": "Availability displayed by the page",
+   "valeurs": null
+  },
+  {
+   "fr": "garantie_annoncee",
+   "en": "stated_warranty",
+   "definition_fr": "Garantie annoncée par la page",
+   "definition_en": "Warranty stated by the page",
+   "valeurs": null
+  },
+  {
+   "fr": "reparateur_connu",
+   "en": "known_repairer",
+   "definition_fr": "Réparateur nommé par la source",
+   "definition_en": "Repairer named by the source",
+   "valeurs": null
+  },
+  {
+   "fr": "statut_verification",
+   "en": "verification_status",
+   "definition_fr": "Confirmé à la source, prix modifié, offre retirée, page inaccessible ou non recoupé",
+   "definition_en": "Confirmed at the source, price changed, offer withdrawn, page unreachable or not cross-checked",
+   "valeurs": [
+    "non_recoupe",
+    "recoupe",
+    "ecart",
+    "retire",
+    "inaccessible",
+    "non recoupé à la source",
+    "confirmé à la source",
+    "offre retirée de la source",
+    "page de la source inaccessible",
+    "relevé corrigé",
+    "prix modifié chez le vendeur",
+    "écart avec le relevé précédent, cause non établie"
+   ]
+  },
+  {
+   "fr": "libelle_statut",
+   "en": "verification_label",
+   "definition_fr": "Libellé du statut de vérification",
+   "definition_en": "Label of the verification status",
+   "valeurs": [
+    "non recoupé à la source",
+    "confirmé à la source",
+    "offre retirée de la source",
+    "page de la source inaccessible",
+    "relevé corrigé",
+    "prix modifié chez le vendeur",
+    "écart avec le relevé précédent, cause non établie"
+   ]
+  },
+  {
+   "fr": "date_recoupement",
+   "en": "rechecked_on",
+   "definition_fr": "Date de la relecture",
+   "definition_en": "Date of the re-reading",
+   "valeurs": null
+  },
+  {
+   "fr": "prix_relu",
+   "en": "rechecked_price",
+   "definition_fr": "Montant lu à la relecture, quand il diffère",
+   "definition_en": "Amount read at the re-reading, when it differs",
+   "valeurs": null
+  },
+  {
+   "fr": "a_reverifier",
+   "en": "stale",
+   "definition_fr": "Vrai quand la dernière lecture a plus de 35 jours",
+   "definition_en": "True when the last reading is more than 35 days old",
+   "valeurs": [
+    "oui",
+    "non",
+    "true",
+    "false"
+   ]
+  },
+  {
+   "fr": "note",
+   "en": "note",
+   "definition_fr": "Remarques de lecture",
+   "definition_en": "Reading notes",
+   "valeurs": null
+  },
+  {
+   "fr": "perimetre",
+   "en": "scope",
+   "definition_fr": "Ce que le prix comprend et ne comprend pas",
+   "definition_en": "What the price includes and excludes",
+   "valeurs": null
+  },
+  {
+   "fr": "perimetre_inclus",
+   "en": "scope_included",
+   "definition_fr": "Ce que le prix comprend",
+   "definition_en": "What the price includes",
+   "valeurs": null
+  },
+  {
+   "fr": "perimetre_exclus",
+   "en": "scope_excluded",
+   "definition_fr": "Ce que le prix ne comprend pas",
+   "definition_en": "What the price excludes",
+   "valeurs": null
+  },
+  {
+   "fr": "engagement_mois",
+   "en": "commitment_months",
+   "definition_fr": "Durée d'engagement, en mois",
+   "definition_en": "Commitment period, in months",
+   "valeurs": null
+  },
+  {
+   "fr": "nature_source",
+   "en": "source_type",
+   "definition_fr": "Page du vendeur, ou tiers",
+   "definition_en": "Seller's page, or third party",
+   "valeurs": [
+    "page_vendeur",
+    "tiers",
+    "page du vendeur",
+    "rapporté par un tiers"
+   ]
+  },
+  {
+   "fr": "libelle_nature_source",
+   "en": "source_type_label",
+   "definition_fr": "Libellé de la nature de la source",
+   "definition_en": "Label of the source type",
+   "valeurs": [
+    "page du vendeur",
+    "rapporté par un tiers"
+   ]
+  },
+  {
+   "fr": "taxe_taux",
+   "en": "tax_rate",
+   "definition_fr": "Taux de la taxe en pour cent, si la page le dit",
+   "definition_en": "Tax rate in per cent, when the page says so",
+   "valeurs": null
+  },
+  {
+   "fr": "taxe_pays",
+   "en": "tax_country",
+   "definition_fr": "Pays du taux de la taxe, code à deux lettres",
+   "definition_en": "Country of the tax rate, two-letter code",
+   "valeurs": null
+  },
+  {
+   "fr": "pays_livraison",
+   "en": "ships_to",
+   "definition_fr": "Pays que la page dit livrer, codes à deux lettres",
+   "definition_en": "Countries the page says it ships to, two-letter codes",
+   "valeurs": null
+  },
+  {
+   "fr": "reference_fabricant",
+   "en": "mpn",
+   "definition_fr": "Référence du fabricant lue sur la page",
+   "definition_en": "Manufacturer part number read on the page",
+   "valeurs": null
+  },
+  {
+   "fr": "gtin",
+   "en": "gtin",
+   "definition_fr": "Code GTIN lu sur la page",
+   "definition_en": "GTIN read on the page",
+   "valeurs": null
+  },
+  {
+   "fr": "cause_ecart",
+   "en": "change_cause",
+   "definition_fr": "Cause d'un prix modifié : changement constaté chez le vendeur entre deux lectures de sa page, ou correction de notre relevé ; vide si elle n'est pas établie",
+   "definition_en": "Cause of a changed price: change observed at the seller between two readings of its page, or correction of our record; empty when not established",
+   "valeurs": [
+    "changement_vendeur",
+    "correction_releve"
+   ]
+  },
+  {
+   "fr": "licence",
+   "en": "license",
+   "definition_fr": "Licence du relevé, quand elle est réglée",
+   "definition_en": "License of the record, when set",
+   "valeurs": null
+  }
+ ]
+}

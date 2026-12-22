@@ -1,0 +1,9 @@
+cff-version: "1.2.0"
+message: "Pour citer ces données, utilisez les métadonnées de l’édition consultée."
+title: "Relevé des offres observées de prix de robots"
+type: dataset
+authors:
+  - name: "Antoine de la Fouchardière"
+url: "https://choosearobot.com/fr-fr/prix"
+version: "2026-12"
+license: CC-BY-4.0

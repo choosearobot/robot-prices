@@ -1,0 +1,261 @@
+{
+  "profile": "tabular-data-package",
+  "name": "robot-prices",
+  "title": "Robot prices: record of observed offers (ChooseARobot)",
+  "description": "Dated, sourced prices of professional robots (humanoids, quadrupeds, service robots, cleaning robots, cobots) observed at named sellers and rental companies, with a verification status per price. Values stay in French; only the headers of robot-prices.csv are in English.",
+  "version": "2026-12-21",
+  "created": "2026-12-21",
+  "homepage": "https://choosearobot.com/en-gb/prices",
+  "id": "https://doi.org/10.5281/zenodo.25334710",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Antoine de la Fouchardière",
+      "role": "author",
+      "organization": "ChooseARobot (Bogno Capital)"
+    }
+  ],
+  "keywords": [
+    "robot prices",
+    "professional robots",
+    "humanoid robots",
+    "quadruped robots",
+    "cleaning robots",
+    "service robots",
+    "cobots",
+    "robot rental",
+    "price observations",
+    "open data"
+  ],
+  "sources": [
+    {
+      "title": "ChooseARobot price register",
+      "path": "https://choosearobot.com/en-gb/prices"
+    }
+  ],
+  "resources": [
+    {
+      "name": "robot-prices",
+      "path": "data/robot-prices.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8-sig",
+      "dialect": {
+        "delimiter": ";",
+        "quoteChar": "\"",
+        "header": true
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "title": "id",
+            "type": "string",
+            "description": "Stable identifier of the price line"
+          },
+          {
+            "name": "model",
+            "title": "modele",
+            "type": "string",
+            "description": "Model name"
+          },
+          {
+            "name": "variant",
+            "title": "version",
+            "type": "string",
+            "description": "Variant named by the page; empty when the page names none"
+          },
+          {
+            "name": "manufacturer",
+            "title": "fabricant",
+            "type": "string",
+            "description": "Manufacturer"
+          },
+          {
+            "name": "category",
+            "title": "categorie",
+            "type": "string",
+            "description": "Robot family"
+          },
+          {
+            "name": "seller",
+            "title": "vendeur",
+            "type": "string",
+            "description": "Seller or rental company named by the source"
+          },
+          {
+            "name": "seller_country",
+            "title": "pays_vendeur",
+            "type": "string",
+            "description": "Country where the seller is established, when read"
+          },
+          {
+            "name": "price",
+            "title": "prix",
+            "type": "number",
+            "description": "Amount read, or lower bound when price_max is filled"
+          },
+          {
+            "name": "price_max",
+            "title": "prix_max",
+            "type": "number",
+            "description": "Upper bound of a range"
+          },
+          {
+            "name": "currency",
+            "title": "devise",
+            "type": "string",
+            "description": "Currency of the page, never converted"
+          },
+          {
+            "name": "tax_basis",
+            "title": "taxe",
+            "type": "string",
+            "description": "HT (excluding tax) or TTC (including tax), when the page says so"
+          },
+          {
+            "name": "price_type",
+            "title": "type_prix",
+            "type": "string",
+            "description": "Kind of price: manufacturer's list price, reseller's price, estimate, rental"
+          },
+          {
+            "name": "unit",
+            "title": "unite",
+            "type": "string",
+            "description": "Unit of the price: purchase, per day, per week, per month"
+          },
+          {
+            "name": "observed_on",
+            "title": "date_releve",
+            "type": "date",
+            "description": "Date of the first reading"
+          },
+          {
+            "name": "source_published_on",
+            "title": "date_publication_source",
+            "type": "date",
+            "description": "Publication date of the source, when read"
+          },
+          {
+            "name": "source_name",
+            "title": "source",
+            "type": "string",
+            "description": "Name of the source"
+          },
+          {
+            "name": "source_url",
+            "title": "url_source",
+            "type": "string",
+            "description": "Address of the page read",
+            "format": "uri"
+          },
+          {
+            "name": "availability",
+            "title": "disponibilite",
+            "type": "string",
+            "description": "Availability displayed by the page"
+          },
+          {
+            "name": "stated_warranty",
+            "title": "garantie_annoncee",
+            "type": "string",
+            "description": "Warranty stated by the page"
+          },
+          {
+            "name": "known_repairer",
+            "title": "reparateur_connu",
+            "type": "string",
+            "description": "Repairer named by the source"
+          },
+          {
+            "name": "verification_status",
+            "title": "statut_verification",
+            "type": "string",
+            "description": "Confirmed at the source, price changed, offer withdrawn, page unreachable or not cross-checked"
+          },
+          {
+            "name": "rechecked_on",
+            "title": "date_recoupement",
+            "type": "date",
+            "description": "Date of the re-reading"
+          },
+          {
+            "name": "rechecked_price",
+            "title": "prix_relu",
+            "type": "number",
+            "description": "Amount read at the re-reading, when it differs"
+          },
+          {
+            "name": "stale",
+            "title": "a_reverifier",
+            "type": "string",
+            "description": "True when the last reading is more than 35 days old"
+          },
+          {
+            "name": "note",
+            "title": "note",
+            "type": "string",
+            "description": "Reading notes"
+          },
+          {
+            "name": "scope_included",
+            "title": "perimetre_inclus",
+            "type": "string",
+            "description": "What the price includes"
+          },
+          {
+            "name": "scope_excluded",
+            "title": "perimetre_exclus",
+            "type": "string",
+            "description": "What the price excludes"
+          },
+          {
+            "name": "commitment_months",
+            "title": "engagement_mois",
+            "type": "integer",
+            "description": "Commitment period, in months"
+          },
+          {
+            "name": "source_type",
+            "title": "nature_source",
+            "type": "string",
+            "description": "Seller's page, or third party"
+          },
+          {
+            "name": "license",
+            "title": "licence",
+            "type": "string",
+            "description": "License of the record, when set",
+            "format": "uri"
+          }
+        ],
+        "primaryKey": "id",
+        "missingValues": [
+          "non établi"
+        ]
+      }
+    },
+    {
+      "name": "robot-prices-json",
+      "path": "data/robot-prices.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "description": "Same observations as robot-prices.csv, with machine codes for statuses; null = not established."
+    },
+    {
+      "name": "dictionary",
+      "path": "data/robot-prices-dictionary.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Column dictionary, French and English definitions, allowed values."
+    }
+  ]
+}

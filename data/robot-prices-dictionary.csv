@@ -1,0 +1,40 @@
+﻿colonne_fr;column_en;definition_fr;definition_en;valeurs_admises;version_schema
+id;id;Identifiant stable de la ligne de prix;Stable identifier of the price line;;1.0.0
+modele;model;Nom du modèle;Model name;;1.0.0
+version;variant;"Version nommée par la page ; vide si la page n'en nomme aucune";"Variant named by the page; empty when the page names none";;1.0.0
+fabricant;manufacturer;Fabricant;Manufacturer;;1.0.0
+categorie;category;Famille de robot;Robot family;;1.0.0
+vendeur;seller;Vendeur ou loueur nommé par la source;Seller or rental company named by the source;;1.0.0
+pays_vendeur;seller_country;Pays d'établissement du vendeur, s'il est lu;Country where the seller is established, when read;;1.0.0
+prix;price;Montant lu, ou borne basse quand prix_max est rempli;Amount read, or lower bound when price_max is filled;;1.0.0
+prix_max;price_max;Borne haute d'une fourchette;Upper bound of a range;;1.0.0
+devise;currency;Devise de la page, jamais convertie;Currency of the page, never converted;EUR | USD | GBP | CNY | CHF | AED;1.0.0
+taxe;tax_basis;HT (hors taxes) ou TTC (toutes taxes comprises), si la page le dit;HT (excluding tax) or TTC (including tax), when the page says so;HT | TTC;1.0.0
+type_prix;price_type;Nature du prix : prix du catalogue du fabricant, prix d'un revendeur, estimation, location;Kind of price: manufacturer's list price, reseller's price, estimate, rental;catalogue | revendeur | estimation | location;1.0.0
+unite;unit;Unité du prix : achat, par jour, par semaine, par mois;Unit of the price: purchase, per day, per week, per month;achat | par heure | par demi-journée | par jour | par semaine | par mois;1.0.0
+date_releve;observed_on;Date de la première lecture;Date of the first reading;;1.0.0
+date_publication_source;source_published_on;Date de publication de la source, si elle est lue;Publication date of the source, when read;;1.0.0
+source;source_name;Nom de la source;Name of the source;;1.0.0
+url_source;source_url;Adresse de la page lue;Address of the page read;;1.0.0
+disponibilite;availability;Disponibilité affichée par la page;Availability displayed by the page;;1.0.0
+garantie_annoncee;stated_warranty;Garantie annoncée par la page;Warranty stated by the page;;1.0.0
+reparateur_connu;known_repairer;Réparateur nommé par la source;Repairer named by the source;;1.0.0
+statut_verification;verification_status;Confirmé à la source, prix modifié, offre retirée, page inaccessible ou non recoupé;Confirmed at the source, price changed, offer withdrawn, page unreachable or not cross-checked;non_recoupe | recoupe | ecart | retire | inaccessible | non recoupé à la source | confirmé à la source | offre retirée de la source | page de la source inaccessible | relevé corrigé | prix modifié chez le vendeur | écart avec le relevé précédent, cause non établie;1.0.0
+libelle_statut;verification_label;Libellé du statut de vérification;Label of the verification status;non recoupé à la source | confirmé à la source | offre retirée de la source | page de la source inaccessible | relevé corrigé | prix modifié chez le vendeur | écart avec le relevé précédent, cause non établie;1.0.0
+date_recoupement;rechecked_on;Date de la relecture;Date of the re-reading;;1.0.0
+prix_relu;rechecked_price;Montant lu à la relecture, quand il diffère;Amount read at the re-reading, when it differs;;1.0.0
+a_reverifier;stale;Vrai quand la dernière lecture a plus de 35 jours;True when the last reading is more than 35 days old;oui | non | true | false;1.0.0
+note;note;Remarques de lecture;Reading notes;;1.0.0
+perimetre;scope;Ce que le prix comprend et ne comprend pas;What the price includes and excludes;;1.0.0
+perimetre_inclus;scope_included;Ce que le prix comprend;What the price includes;;1.0.0
+perimetre_exclus;scope_excluded;Ce que le prix ne comprend pas;What the price excludes;;1.0.0
+engagement_mois;commitment_months;Durée d'engagement, en mois;Commitment period, in months;;1.0.0
+nature_source;source_type;Page du vendeur, ou tiers;Seller's page, or third party;page_vendeur | tiers | page du vendeur | rapporté par un tiers;1.0.0
+libelle_nature_source;source_type_label;Libellé de la nature de la source;Label of the source type;page du vendeur | rapporté par un tiers;1.0.0
+taxe_taux;tax_rate;Taux de la taxe en pour cent, si la page le dit;Tax rate in per cent, when the page says so;;1.0.0
+taxe_pays;tax_country;Pays du taux de la taxe, code à deux lettres;Country of the tax rate, two-letter code;;1.0.0
+pays_livraison;ships_to;Pays que la page dit livrer, codes à deux lettres;Countries the page says it ships to, two-letter codes;;1.0.0
+reference_fabricant;mpn;Référence du fabricant lue sur la page;Manufacturer part number read on the page;;1.0.0
+gtin;gtin;Code GTIN lu sur la page;GTIN read on the page;;1.0.0
+cause_ecart;change_cause;"Cause d'un prix modifié : changement constaté chez le vendeur entre deux lectures de sa page, ou correction de notre relevé ; vide si elle n'est pas établie";"Cause of a changed price: change observed at the seller between two readings of its page, or correction of our record; empty when not established";changement_vendeur | correction_releve;1.0.0
+licence;license;Licence du relevé, quand elle est réglée;License of the record, when set;;1.0.0
